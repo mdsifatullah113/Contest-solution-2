@@ -6,8 +6,9 @@ Welcome to my competitive programming repository
 ## Platforms
 - Codeforces
 
-##Language
+## Language
 -C++
 
-##Author 
-MD. Sifatullah dept. of CSE university of rajshahi
+## Author 
+MD. Sifatullah <br>
+Dept. of CSE University of Rajshahi
